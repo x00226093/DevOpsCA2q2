@@ -2,7 +2,7 @@ name: Bash Script CI
 on:
   push:
     branches:
-      - main
+      - BASH-CI
     paths:
       - 'hello.sh'
 
