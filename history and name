@@ -1,0 +1,101 @@
+Conor Shanahan x00226093
+i also have commands from q1 as i had some issues setting it up
+
+
+507  cd Y3
+  508  cd Devops
+  509  cd devops
+  510  ls
+  511  git clone https://github.com/pearse1104/DevopsCA2q1.git Q1
+  512  ls
+  513  cd Q1
+  514  ls
+  515  cd ..
+  516  gh repo create DevOpsCA2q1 --public --clone
+  517  cp ../Q1/index.html .
+  518  ls
+  519  cd DevOpsCA2q1
+  520  cp ../Q1/index.html .
+  521  mkdir -p .github/workflows
+  522  ls
+  523  cp ../Q1/cicd.yml .github/workflows/cicd.yml
+  524  nano .github/workflows/cicd.yml
+  525  nano index.html
+  526  git add .
+  527  git commit -m "initial cicd setup"
+  528  git push origin main
+  529  git push -u origin main
+  530  git remote set-url origin https://github.com/x00226093/DevOpsCAq1.git
+  531  git stage
+  532  git add .
+  533  git commit -m "initial cicd setup"
+  534  git status
+  535  git add .
+  536  git status
+  537  ls
+  538  git push -u origin master
+  539  git remote add origin https://github.com/x00226093/DevOpsCA2.git
+  540  git push origin master
+  541  cd
+  542  cd Y3/devops
+  543  git clone https://github.com/pearse1104/DevOpsCA2q2.git src-q2
+  544  gh repo create DevOpsCA2q2 --public --clone
+  545  cd DevOpsCA2q2
+  546  cp ../src-q2/index.html .
+  547  cp ../src-q2/hello.sh .
+  548  mkdir -p .github/workflows
+  549  cp ../src-q2/bash-ci.yml .github/workflows/bash-ci.yml
+  550  ls
+  551  nano hello.sh
+  552  nano .github/workflows/bash-ci.yml
+  553  git remote add origin https://github.com/x00226093/DevOpsCA2q2.git
+  554  git branch -M main
+  555  git push -u origin main
+  556  cd ..
+  557  git remote add origin https://github.com/x00226093/DevOpsCA2q2.git
+  558  git branch -M main
+  559  git push -u origin main
+  560  ls
+  561  cd DevOpsCAq2
+  562  cd DevOpsCA2q2
+  563  ls
+  564  nano hello.sh
+  565  git add .
+  566  git status
+  567  git commit -m "setup bash ci"
+  568  git push origin main
+  569  nano index.html
+  570  git add index.html
+  571  git commit -m "edit index.html only"
+  572  git push origin main
+  573  echo "# trigger test" >> hello.sh
+  574  git add hello.sh
+  575  git commit -m "edit hello.sh to trigger CI"
+  576  git push origin main
+  577  nano .github/workflows/bash-ci.yml
+  578  git add .github/workflows/bash-ci.yml
+  579  git commit -m "restrict CI trigger to BASH-CI branch"
+  580  git push origin main
+  581  git checkout -b BASH-CI
+  582  echo "# branch test" >> hello.sh
+  583  git add hello.sh
+  584  git commit -m "test CI on BASH-CI branch"
+  585  git push origin BASH-CI
+  586  cd ..
+  587  git remote add origin https://github.com/x00226093/DevOpsCA2q1.git
+  588  git branch -M main
+  589  git push -u origin main
+  590  ls
+  591  cd DevOpsCA2q1
+  592  ls
+  593  nano index.html
+  594  nano .github/workflows/cicd.yml
+  595  git add .
+  596  git commit -m "initial cicd setup"
+  597  git push origin main
+  598  cd ..
+  599  cd DevOpsCA2q2
+  600  ls
+  601  whoami > me.txt
+  602  cat me.txt
+  603  history > History.txt
